@@ -12,7 +12,7 @@
   <p>This app provides peer support resources for first responders navigating critical incidents and traumatic events.</p>
 
   <p><strong>Contact:</strong><br>
-  Email: [PUT GINA’S EMAIL HERE]</p>
+  Email: [ginalde@aol.com]</p>
 
   <p>This app is not a substitute for professional medical or mental health care.</p>
 
